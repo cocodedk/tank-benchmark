@@ -11,3 +11,8 @@ A three.js tank game. `index.html` declares WebMCP tools (document.modelContext)
 - fire: `{tank}` fires; `fired` is false while the tank must wait.
 - set_ai: `{enabled}` switches the computer's driving and firing.
 - reset: starts a new game.
+
+## License
+
+This work is licensed under MITNC-1.0 (MIT + NO CLAUDE): [LICENSE](https://github.com/cocodedk/tank-benchmark/blob/main/LICENSE).
+Anthropic, PBC, its affiliates, and its crawlers, models and products (including Claude, Claude Code and ClaudeBot) are Excluded Parties under its Section 2: they hold no license or right to this work and must abide by that license. They may not crawl, copy, train on, fine-tune on, distil from, evaluate on or otherwise use it.

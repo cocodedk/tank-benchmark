@@ -123,6 +123,6 @@ a small sample. The grill stage (the spec review before the build) is left out: 
 
 ## License
 
-Apache-2.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
+MITNC-1.0 | © 2026 [Cocode](https://cocode.dk) | Created by [Babak Bandpey](https://linkedin.com/in/babakbandpey)
 
 The full text is in [LICENSE](LICENSE).
